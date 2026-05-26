@@ -1,0 +1,23 @@
+version: 2
+
+sources:
+  - name: raw
+    description: "The raw Olist data, as ingested from the source CSV files."
+    schema: public
+    tables:
+      - name: customers
+        description: "The raw customers data, as ingested from the source CSV file."
+      - name: geolocation
+        description: "The raw geolocation data, as ingested from the source CSV file."
+      - name: order_items
+        description: "The raw order_items data, as ingested from the source CSV file."
+      - name: order_payments
+        description: "The raw order_payments data, as ingested from the source CSV file."
+      - name: order_reviews
+        description: "The raw order_reviews data, as ingested from the source CSV file."
+      - name: orders
+        description: "The raw orders data, as ingested from the source CSV file."
+      - name: products
+        description: "The raw products data, as ingested from the source CSV file."
+      - name: sellers
+        description: "The raw sellers data, as ingested from the source CSV file."

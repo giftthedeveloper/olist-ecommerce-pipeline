@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: mart_revenue_by_category
+    description: "Total revenue per product category, including price and freight."
+    columns:
+      - name: product_category
+        description: "Product category name."
+        tests:
+          - not_null
+          - unique
+
+  - name: mart_order_fulfillment
+    description: "Average delivery time in days per seller state."
+    columns:
+      - name: seller_state
+        description: "Brazilian state where the seller is located."
+        tests:
+          - not_null
+          - unique
+
+  - name: mart_customer_retention
+    description: "Customers who placed more than one order."
+    columns:
+      - name: customer_id
+        description: "Unique customer identifier."
+        tests:
+          - not_null
+          - unique
